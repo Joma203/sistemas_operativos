@@ -1,5 +1,5 @@
 
-## Compilación
+## Compilación:
 
 Ejecutar los siguientes comandos en la terminal dentro del directorio del proyecto:
 
@@ -12,7 +12,7 @@ Esto generará los ejecutables **`owner`** y **`client`**.
 
 ---
 
-## Ejecución
+## Ejecución:
 
 1. **Abrir dos terminales.**
 
